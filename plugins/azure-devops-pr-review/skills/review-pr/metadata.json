@@ -1,0 +1,10 @@
+{
+  "name": "review-pr",
+  "displayName": "Review PR Azure DevOps",
+  "description": "Lance une review complète d'une Pull Request Azure DevOps avec une team de 2 agents : revue technique (SOLID, standards, syntaxe) et revue fonctionnelle (adéquation avec les User Stories liées)",
+  "version": "1.0.0",
+  "author": { "name": "Florian" },
+  "tags": ["azure-devops", "pull-request", "code-review", "solid", "user-story"],
+  "category": "Development",
+  "updatedAt": "2026-03-23"
+}

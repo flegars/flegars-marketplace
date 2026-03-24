@@ -1,0 +1,7 @@
+{
+  "name": "azure-devops-pr-review",
+  "description": "Review de Pull Requests Azure DevOps via une team d'agents spécialisés (technique + fonctionnel)",
+  "version": "1.0.0",
+  "author": { "name": "Florian" },
+  "license": "MIT"
+}

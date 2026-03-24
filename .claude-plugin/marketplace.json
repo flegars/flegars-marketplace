@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "florian-marketplace",
+  "owner": {
+    "name": "Florian"
+  },
+  "metadata": {
+    "description": "Marketplace personnelle de plugins Claude Code",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "azure-devops-pr-review",
+      "source": "./plugins/azure-devops-pr-review",
+      "description": "Review de Pull Requests Azure DevOps via une team d'agents (technique + fonctionnel)",
+      "category": "development",
+      "tags": ["azure-devops", "pull-request", "code-review", "solid", "user-story"]
+    }
+  ]
+}
